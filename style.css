@@ -13,13 +13,13 @@ svg{width:24px;height:24px;flex:none}
 .defs{position:absolute;width:0;height:0;overflow:hidden}
 .wrap{width:min(var(--max),100% - var(--gutter)*2);margin-inline:auto}
 header{position:absolute;inset:0 0 auto;height:94px;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:22px;border-bottom:1px solid #ffffff24}
-.logo,.tools,nav,.lang,.telegram,.buttons,.compat,.scroll,.over,.download,.watch,.watch i,.channel,.links{display:flex;align-items:center}
+.logo,.tools,nav,.lang,.telegram,.buttons,.compat,.scroll,.over,.download,.watch,.watch i,.channel{display:flex;align-items:center}
 .logo{gap:10px;font:22px/1 Russo,sans-serif;letter-spacing:-1px;text-transform:uppercase}
 .logo span{transform:skew(-11deg)}
 .logo img{width:40px;object-fit:contain}
 nav,.tools{font-weight:550;font-size:15px;gap:clamp(21px,3vw,47px)}
 nav a{color:#e1e6f2}
-nav a:hover,.logo:hover,.links a:hover,footer a:hover,.instructions a:hover{color:var(--orange)}
+nav a:hover,.logo:hover,footer a:hover,.instructions a:hover{color:var(--orange)}
 .tools{gap:26px}
 .lang{font-size:13px;font-weight:650;gap:7px}
 .lang i{font-style:normal;opacity:.3}
@@ -85,8 +85,7 @@ h3{font-size:23px;letter-spacing:-.02em}
 .choices h3{margin:15px 0 6px}
 .choices p,.instructions p,footer p{color:var(--muted);text-wrap:pretty}
 .install h2{margin-bottom:30px;font-size:clamp(46px,5vw,72px)}
-.links{gap:22px;font-size:14px;margin-top:16px;color:var(--muted)}
-.links a,details a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:#ffffff5c}
+details a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:#ffffff5c}
 .instructions p{margin-top:12px}
 details{border-top:1px solid var(--line);margin-top:24px;padding-top:18px}
 summary{font-weight:600;cursor:pointer}
