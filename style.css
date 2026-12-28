@@ -28,12 +28,11 @@ nav a:hover,.logo:hover,.links a:hover,footer a:hover,.instructions a:hover{colo
 .telegram{gap:9px;border:1px solid #ffffff4f;border-radius:9px;font-size:14px;padding:10px 17px;background:#0c112663;backdrop-filter:blur(16px)}
 .telegram:hover{border-color:#fff;background:#28375070}
 .telegram svg,.channel svg{width:19px;height:19px}
-.hero{position:relative;isolation:isolate;overflow:hidden;background:#020519}
-.art,.art:before,.art:after{position:absolute;inset:0;pointer-events:none}
-.art{z-index:-1}
-.art img{display:block;position:absolute;right:0;top:50%;transform:translateY(-50%);width:min(100%,1920px);height:100%;object-fit:cover;object-position:51% center;animation:arrive .8s cubic-bezier(.15,.65,.2,1)}
-.art:after{content:"";background:linear-gradient(90deg,#030515a8,transparent 52%),linear-gradient(180deg,#020612a8,transparent 25%,transparent 76%,var(--bg) 100%)}
-@keyframes arrive{from{transform:translate(2%,-50%) scale(1.025);opacity:.65}}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 67% 47%,#091433,transparent 70%),var(--bg)}
+.art,.art:after{position:absolute;inset:0;pointer-events:none}
+.art{z-index:-1;display:flex;justify-content:flex-end;align-items:center;max-width:1780px;margin:auto}
+.art img{display:block;width:62%;height:auto;mask-image:linear-gradient(90deg,transparent,#000 16%),linear-gradient(180deg,transparent,#000 14%,#000 84%,transparent);mask-composite:intersect}
+.art:after{content:"";background:linear-gradient(180deg,#020612ca,transparent 22%,transparent 78%,var(--bg))}
 .hero-inner{position:relative;min-height:clamp(744px,100svh,1010px);display:flex;align-items:center;padding-block:128px 95px}
 .intro{position:relative;width:52%}
 .over,.scroll{font:600 12px/1.3 Golos,sans-serif;text-transform:uppercase;letter-spacing:2px;gap:13px}
@@ -41,7 +40,7 @@ nav a:hover,.logo:hover,.links a:hover,footer a:hover,.instructions a:hover{colo
 .over b{width:37px;height:11px;background:repeating-linear-gradient(90deg,currentColor 0 5px,transparent 5px 8px);transform:skew(-24deg)}
 h1,h2,h3,p{margin:0}
 h1,h2{font-family:Russo,Impact,sans-serif;font-weight:400;line-height:.83;text-transform:uppercase;transform:skewX(-11deg);transform-origin:bottom left}
-h1{font-size:clamp(112px,10.6vw,165px);margin:26px 0 31px -.032em;letter-spacing:-.052em;width:max-content}
+h1{font-size:min(9.7vw,149px);margin:26px 0 31px -.032em;letter-spacing:-.052em;width:max-content}
 h1 span,h1 strong{display:block}
 h1 strong{font-weight:400;color:var(--orange);margin-top:.035em}
 .intro>p:not(.compat){font-size:clamp(18px,1.42vw,22px);letter-spacing:-.018em;line-height:1.48;color:#e4e8f3;max-width:22em;text-wrap:pretty}
@@ -60,7 +59,9 @@ h1 strong{font-weight:400;color:var(--orange);margin-top:.035em}
 .scroll{position:absolute;bottom:35px;left:0;color:#a2aec3;letter-spacing:1.55px;font-size:11px}
 .scroll svg{transform:rotate(90deg);color:var(--orange);width:20px}
 .scroll:hover{color:#fff;transform:translateY(3px)}
-@media(min-width:1710px){.art img{right:50%;transform:translate(50%,-50%);animation:none;mask-image:linear-gradient(90deg,transparent,black 19%,black 87%,transparent)}}
+html:lang(ru) h1{font-size:min(6.1vw,94px);transform:skewX(-11deg) scaleX(.88);letter-spacing:-.045em}
+html:lang(ru) h1 strong{display:none}
+@media(min-width:1780px){.art{mask-image:linear-gradient(90deg,transparent,#000 8%,#000 96%,transparent)}}
 .game,.controls,.install{padding-block:clamp(64px,7vw,112px);border-bottom:1px solid var(--line)}
 .game{padding-top:76px}
 h2{font-size:clamp(34px,4vw,62px);line-height:1.04;letter-spacing:-.035em;margin:18px 0 46px;max-width:96%;text-wrap:balance}
@@ -85,16 +86,16 @@ h3{font-size:23px;letter-spacing:-.02em}
 .choices p,.instructions p,footer p{color:var(--muted);text-wrap:pretty}
 .install h2{margin-bottom:30px;font-size:clamp(46px,5vw,72px)}
 .links{gap:22px;font-size:14px;margin-top:16px;color:var(--muted)}
-.links a,.credits,details a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:#ffffff5c}
+.links a,details a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:#ffffff5c}
 .instructions p{margin-top:12px}
 details{border-top:1px solid var(--line);margin-top:24px;padding-top:18px}
 summary{font-weight:600;cursor:pointer}
 details a{display:inline-block;margin-top:10px}
-footer{display:flex;gap:44px;align-items:center;padding-block:42px 52px;font-size:14px}
+footer{display:flex;justify-content:space-between;gap:30px;align-items:center;padding-block:42px 52px;font-size:14px}
 footer strong{font-size:17px}
 footer p{margin-top:4px}
 .channel{gap:7px;color:#7dc6ff;font-weight:600;font-size:16px}
-.credits{margin-left:auto;color:var(--muted)}
+
 dialog{background:none;border:none;padding:0;width:min(1140px,93vw,151vh);max-width:none;overflow:visible}
 dialog::backdrop{background:#01030af0;backdrop-filter:blur(12px)}
 #close{bottom:auto;top:-52px;font-size:27px;line-height:1;right:0}
@@ -102,15 +103,15 @@ dialog video{background:#000;border-radius:10px}
 @media(max-width:1120px){
   :root{--gutter:5%}header{height:80px}nav,.tools{gap:20px}
   .hero-inner{min-height:clamp(670px,88svh,760px);padding-block:108px 82px}
-  .art img{object-position:50% center;width:100%;height:auto;min-height:80%;mask-image:linear-gradient(180deg,transparent 0%,black 13%,black 91%,transparent)}
-  .art:after{background:linear-gradient(90deg,#020416be 2%,transparent 66%),linear-gradient(180deg,#020612ad,transparent 27%,transparent 75%,var(--bg))}
+  .watch small{display:none}
   .buttons{gap:19px}.download{font-size:16px;padding-inline:21px;min-height:56px}.watch{gap:8px}.watch i{width:35px;height:35px}
-  h1{font-size:10.6vw}.intro>p:not(.compat){max-width:21em}
+  h1{font-size:10vw}.intro>p:not(.compat){max-width:21em}
   .split{gap:4%}.modes button{grid-template-columns:35px 1fr;padding:16px 0}.description{font-size:14px}
 }
 @media(max-width:880px){
-  nav{display:none}.hero-inner{min-height:645px}.intro{width:54%}.watch small{display:none}
-  .art img{min-height:0}.intro>p:not(.compat){max-width:18em}
+  nav{display:none}.hero-inner{min-height:645px}.intro{width:54%}
+  .intro>p:not(.compat){max-width:min(17em,38vw)}
+  .art:after{background:linear-gradient(90deg,#02041599 32%,transparent 60%),linear-gradient(180deg,#020612ca,transparent 22%,transparent 78%,var(--bg))}
   .split{display:flex;gap:18px;flex-direction:column-reverse;align-items:stretch}
   .modes button{padding:15px 0}.description{font-size:16px}
   h2{margin-bottom:28px}.install{grid-template-columns:1fr 1fr;gap:6%}
@@ -120,28 +121,26 @@ dialog video{background:#000;border-radius:10px}
   :root{--gutter:6%}header{height:69px}.logo{font-size:18px;gap:6px}.logo img{width:32px}.tools{gap:16px}
   .telegram{padding:8px;border-radius:50%}.telegram span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%)}
   .hero{background:var(--bg)}.hero-inner{padding:0;min-height:0;display:block}
-  .art{height:clamp(296px,76vw,470px);position:relative;margin-top:56px}
-  .art img{width:100%;height:100%;object-position:98% center;mask-image:none;animation:none}
-  .art:after{background:linear-gradient(180deg,var(--bg),transparent 15%,transparent 74%,var(--bg))}
+  .art{position:relative;margin-top:56px}
+  .art img{width:100%;mask-image:none}
+  .art:after{background:linear-gradient(180deg,var(--bg),transparent 15%,transparent 79%,var(--bg))}
+  html:lang(ru) h1{font-size:15.6vw}
   .intro{width:100%;margin-top:-4.2vw}.over{font-size:11px;gap:10px;letter-spacing:1.6px}
   h1{display:flex;font-size:14.1vw;gap:.145em;line-height:.99;margin:13px 0 13px -.025em}
   h1 strong{margin:0}.intro>p:not(.compat){font-size:clamp(16px,4.13vw,19px);max-width:28em;line-height:1.43}
   .buttons{gap:22px;margin-top:24px}.download{font-size:16px;min-height:54px;padding:0 18px;gap:8px}
-  .watch{font-size:15px}.watch i{width:32px;height:32px}.watch small{display:none}
+  .watch{font-size:15px}.watch i{width:32px;height:32px}
   .compat{font-size:12px;gap:7px;margin:14px 0 0;flex-wrap:wrap}.scroll{display:none}
   .game{padding-top:76px}h2{font-size:clamp(30px,7vw,44px)}
   .choices,.install{grid-template-columns:1fr;gap:30px}
   .choices>div{padding-left:52px;position:relative}.choices svg{position:absolute;top:0;left:0;width:32px}
   .choices h3{margin:0 0 3px;font-size:21px}.choices p,.description,.instructions p{font-size:15px}
   .screen{border-radius:10px}.install h2{font-size:44px}
-  .credits{margin-left:0}footer{justify-content:space-between;font-size:13px}.channel{font-size:14px}
+  footer{font-size:13px}.channel{font-size:14px}
 }
 @media(max-width:380px){.download{font-size:14px;padding-inline:12px}.watch{font-size:14px}.buttons{gap:14px}.compat{font-size:11px}.logo{font-size:16px}.tools{gap:12px}}
 @media(max-height:520px) and (orientation:landscape){dialog{width:76vw}#close{top:0;right:-50px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
-@media(min-width:1121px) and (max-width:1710px){
-  .art img{height:min(100%,61vw);object-position:65% center;mask-image:linear-gradient(180deg,transparent 0%,black 12%,black 90%,transparent)}
-}
 .intro>p:not(.compat){text-wrap:balance}
 .watch{text-shadow:0 1px 6px #030715,0 0 10px #030715}
 @media(min-width:721px){.hero:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 35% 24% at 25% 70%,#03071b94,transparent)}}

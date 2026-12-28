@@ -18,7 +18,7 @@ function showState() {
 function localize(language) {
   const en = language === 'en'
   document.documentElement.lang = en ? 'en' : 'ru'
-  document.title = en ? 'Desk Rally — Race across your Mac desktop' : 'Desk Rally — Покатушки на рабочем столе Mac'
+  document.title = en ? 'Desk Rally — Race across your Mac desktop' : 'Покатушки — гонки на рабочем столе Mac'
   for (const element of all('[data-en]')) {
     element.dataset.ru ??= element.textContent
     element.textContent = en ? element.dataset.en : element.dataset.ru
